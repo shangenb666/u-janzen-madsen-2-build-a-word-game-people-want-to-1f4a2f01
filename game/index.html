@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Wordfathom: letters fall into a well, you steer them, and every word you spell in a row or a column clears for points.">
+<title>Wordfathom — Letters fall. Words rise.</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #071018; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Wordfathom: steer falling letters into the well and spell words of three or more letters in a row or a column to clear them"></canvas>
+<noscript><p style="color:#dceef5;font-family:system-ui,sans-serif;padding:2em">Wordfathom needs JavaScript to play.</p></noscript>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
